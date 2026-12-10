@@ -1,160 +1,99 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kamran Mosleh</title>
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" href="css/style.css">
-    <style>
-        /* Inline styles for basic layout - consider moving to style.css for more complex styling */
-        .hierarchy-diagram {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 20px;
-            margin-bottom: 30px;
-        }
-
-        .branch {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .node {
-            position: relative;
-            padding: 10px 20px;
-            border: 1px solid #ccc;
-            border-radius: 5px;
-            text-align: center;
-        }
-
-        .vertical-line {
-            width: 1px;
-            background-color: #ccc;
-            height: 30px;
-        }
-
-        .level-1-nodes {
-            display: flex;
-            gap: 50px;
-        }
-
-        .level-1-nodes .node {
-            background-color: #e0f7fa; /* Light Cyan for Level 1 */
-        }
-
-        .level-2-nodes {
-            display: flex;
-            gap: 30px;
-        }
-
-        .level-2-nodes .node {
-            background-color: #f0f4c3; /* Light Lime for Level 2 */
-            padding: 8px 15px; /* Button padding */
-        }
-
-        .level-2-nodes .node a {
-            text-decoration: none;
-            color: #333;
-            font-weight: bold;
-            display: block; /* Make the entire node clickable */
-        }
-
-        .level-3-nodes {
-            display: flex;
-            gap: 15px;
-        }
-
-        .level-3-nodes .node {
-            background-color: #fce4ec; /* Light Pink for Level 3 (buttons) */
-            padding: 6px 12px; /* Button padding */
-            font-size: 0.9em;
-        }
-
-        .level-3-nodes .node a {
-            text-decoration: none;
-            color: #333;
-            font-weight: bold;
-            display: block; /* Make the entire node clickable */
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kamran Mosleh — engineering and digital technology. Selected work in digital twins, structural health monitoring and applied structural research.">
+  <meta name="theme-color" content="#142b3a">
+  <title>Kamran Mosleh — Engineering &amp; Digital Technology</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header>
-        <h1>Welcome to My Page!</h1>
-    </header>
-    <main>
-        <img src="images/homepage_banner.png" alt="Homepage Banner" class="homepage-banner" style="max-width: 40%; height: auto; margin-bottom: 15px;">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header shell">
+    <a class="wordmark" href="./" aria-label="Kamran Mosleh home">KM<span>.</span></a>
+    <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#research">Research</a><a href="#lab">Lab</a><a href="#about">About</a></nav>
+    <a class="header-contact" href="#contact">Get in touch</a>
+  </header>
+  <main id="main">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Kamran Mosleh / Engineer</p>
+        <h1 id="hero-title">Engineering &amp;<br><span>Digital Technology.</span></h1>
+        <p class="hero-statement">Connecting structures,<br>data and real-world decisions.</p>
+        <p class="hero-description">I bring structural engineering and digital systems together through digital twins, structural health monitoring and applied research.</p>
+        <div class="actions"><a class="button primary" href="#work">Explore my work</a><a class="button secondary" href="#cv">CV &amp; background</a></div>
+      </div>
+      <figure class="hero-figure">
+        <div class="figure-heading"><span>Physical systems / Digital thinking</span><span class="crosshair" aria-hidden="true">+</span></div>
+        <svg class="structure" viewBox="0 0 520 470" role="img" aria-labelledby="structure-title structure-desc">
+          <title id="structure-title">A conceptual connection between structures and data</title>
+          <desc id="structure-desc">An abstract wireframe structure with highlighted connection points and a schematic signal. This is an illustration, not a project model or measured data.</desc>
+          <defs>
+            <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#b4c8d6" stroke-width=".5" opacity=".55"/></pattern>
+            <linearGradient id="plane" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dceaf2"/><stop offset="1" stop-color="#f3f7fa"/></linearGradient>
+          </defs>
+          <rect width="520" height="470" fill="url(#grid)"/>
+          <g fill="none" stroke="#7392a5" stroke-width="1">
+            <path d="M48 333L272 195L476 294L250 436Z" fill="url(#plane)"/>
+            <path d="M48 333L250 436M94 305L295 408M137 278L341 381M182 250L385 353M227 223L431 323M90 354L313 216M130 375L354 236M171 396L395 255M212 416L435 275"/>
+          </g>
+          <g fill="none" stroke="#31536b" stroke-width="1.7" stroke-linejoin="round">
+            <path d="M94 305V171Q94 124 137 145L295 223Q337 244 337 291V382"/>
+            <path d="M138 278V144Q138 97 181 118L339 196Q381 217 381 264V355"/>
+            <path d="M182 250V117Q182 70 225 91L383 169Q425 190 425 237V327"/>
+            <path d="M226 223V90Q226 43 269 64L427 142Q469 163 469 210V300"/>
+            <path d="M94 171L226 90M137 145L269 64M295 223L427 142M337 291L469 210M94 237L226 156M337 337L469 255"/>
+          </g>
+          <path d="M138 278V144Q138 97 181 118L339 196Q381 217 381 264V355" fill="none" stroke="#225bce" stroke-width="2.5"/>
+          <g fill="#225bce" stroke="#f5f8fa" stroke-width="3"><circle cx="138" cy="278" r="6"/><circle cx="181" cy="118" r="6"/><circle cx="339" cy="196" r="6"/><circle cx="381" cy="355" r="6"/></g>
+          <g stroke="#225bce" fill="none"><path d="M181 118V39H67M381 355V408H455" stroke-dasharray="4 5"/></g>
+          <rect x="30" y="23" width="94" height="30" rx="3" fill="#fff" stroke="#b4c8d6"/>
+          <path d="M40 39H53L58 32L64 45L70 35L76 39H113" stroke="#225bce" stroke-width="1.5" fill="none"/>
+          <path d="M453 400V416M461 400V416M449 404H465M449 412H465" stroke="#e1a237" stroke-width="2"/>
+        </svg>
+        <figcaption><span>Structure. Signal. Understanding.</span><span>Conceptual illustration</span></figcaption>
+      </figure>
+    </section>
+    <div class="discipline-strip" aria-label="Areas of focus"><div class="shell"><span>Structural engineering</span><span>Digital twins</span><span>Structural health monitoring</span><span>Applied research</span></div></div>
 
-        <p>I am a multidisciplinary engineer with expertise in technologies for digital transformation like <b>IoT and web application</b>, <b>Machine Learning</b>, <b>Civil Engineering</b>, and <b>Digital Marketing</b>. I have a strong background in data analysis and visualization, and I am passionate about using technology to solve real-world problems.</p>
-        <p>My research interests include the integration of IoT and Machine Learning in <b>smart cities</b>, as well as the application of <b>digital twins</b> in urban planning. I am also interested in the intersection of technology and sustainability, and how we can use <b>data</b> to create more efficient and <strong>sustainable cities</strong>.</p>
+    <section class="section shell" id="work" aria-labelledby="work-title">
+      <div class="section-heading"><div><p class="eyebrow">Selected work</p><h2 id="work-title">Engineering, in practice.</h2></div><p>From physical infrastructure to the digital systems that help us understand it.</p></div>
+      <article class="featured-project" id="lomtwin">
+        <div class="project-identity"><p class="eyebrow">Professional work / Digital twins</p><h3>LomTWIN</h3><p class="project-subtitle">Bringing engineering context<br>into digital systems.</p><div class="tags"><span>openBIM / IFC</span><span>System architecture</span><span>Sensor integration</span></div><p class="project-credit">Company project · Collaborative engineering</p></div>
+        <div class="project-story"><p class="lead">Digital-twin development at the intersection of infrastructure, information models and sensor data.</p><p>My work connects engineering knowledge with the development of digital platforms. LomTWIN is a company and team effort; the project and its wider achievements belong to that collective context.</p>
+          <details class="case-study"><summary>Project context<span class="expand-icon" aria-hidden="true"></span></summary><div class="case-body"><dl><dt>Engineering context</dt><dd>Connecting information about physical assets with digital models and monitoring data.</dd><dt>My focus</dt><dd>Digital-twin development, engineering software architecture and the integration of model and sensor information within a team.</dd><dt>Approach</dt><dd>Use engineering semantics and interoperable information models to connect the physical and digital views of infrastructure.</dd><dt>Scope of this overview</dt><dd>Professional work described at a high level. Proprietary implementation, client information and internal results are not included.</dd></dl></div></details>
+        </div>
+      </article>
+      <div class="work-secondary">
+        <article class="civil-project"><p class="eyebrow">Professional experience</p><h3>Civil &amp; Bridge Engineering</h3><p>A foundation in structural engineering, design, project delivery and the practical constraints of infrastructure.</p><details class="case-study"><summary>Engineering background<span class="expand-icon" aria-hidden="true"></span></summary><div class="case-body"><dl><dt>Context</dt><dd>Civil structures and bridges, connecting design decisions with construction and delivery.</dd><dt>My background</dt><dd>Structural and civil engineering, with experience across design, execution and project responsibilities.</dd><dt>Perspective</dt><dd>Consider physical behavior, project constraints and the people responsible for delivering and maintaining the asset.</dd><dt>Scope</dt><dd>A professional background overview. No client-specific designs, performance figures or project documents are presented.</dd></dl></div></details></article>
+        <aside class="research-feature"><p class="eyebrow">Featured applied research</p><h3>Event-Driven<br>SHM Platform</h3><p>Connecting structural monitoring with event-driven software and vibration-data analysis.</p><a class="text-link" href="#shm">Explore the research</a><div class="signal-mark" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></aside>
+      </div>
+    </section>
 
-        <section class="hierarchy-diagram">
-            <h2>Explore My Content</h2>
+    <section class="research-section" id="research" aria-labelledby="research-title"><div class="shell section">
+      <div class="section-heading"><div><p class="eyebrow">Applied research</p><h2 id="research-title">Understanding how<br>structures behave.</h2></div><p>Structural mechanics, monitoring and computational methods — with a focus on engineering questions.</p></div>
+      <article class="research-row" id="shm"><div class="research-meta"><span class="topic">Monitoring &amp; systems</span><span class="status">MSc thesis research</span></div><div class="research-content"><h3>Event-Driven SHM Platform</h3><p>A thesis platform that brings event-driven software architecture to structural health monitoring and vibration-data analysis.</p><details class="case-study"><summary>Research overview<span class="expand-icon" aria-hidden="true"></span></summary><div class="case-body"><dl><dt>Research context</dt><dd>Organizing the flow from structural measurements to analysis in a monitoring system.</dd><dt>My contribution</dt><dd>Thesis work connecting structural health monitoring with software architecture and vibration-data processing.</dd><dt>Approach</dt><dd>An event-driven platform that separates the handling of data from its analysis.</dd><dt>Evidence and scope</dt><dd>This overview describes the thesis platform. It makes no claim of field deployment or independently validated performance.</dd></dl></div></details></div></article>
+      <article class="research-row" id="rcs"><div class="research-meta"><span class="topic">Structural mechanics</span><span class="status">Structural research</span></div><div class="research-content"><h3>Seismic Performance of RCS Joints</h3><p>Research into the seismic behavior of reinforced-concrete-column and steel-beam connections, using nonlinear structural analysis.</p><details class="case-study"><summary>Research overview<span class="expand-icon" aria-hidden="true"></span></summary><div class="case-body"><dl><dt>Research question</dt><dd>How composite connections respond to seismic demands.</dd><dt>My contribution</dt><dd>Structural engineering research on RCS connections and their seismic response.</dd><dt>Approach</dt><dd>Nonlinear analysis to study the behavior of composite structural joints.</dd><dt>Evidence and scope</dt><dd>A research summary without unverified numerical results, publication claims or bibliographic details.</dd></dl></div></details></div></article>
+      <article class="research-row slab-row" id="slab"><div class="research-meta"><span class="topic">Concrete structures</span><span class="status manuscript">Manuscript in preparation</span></div><div class="research-content"><h3>Slab Research</h3><p class="research-subtitle">Concrete slab behavior · Collaborative research</p><p>Research on concrete slab behavior, developed in collaboration. The research work is complete, and we are now writing the manuscript.</p><p class="research-status"><strong>Research completed; manuscript in preparation</strong></p><details class="case-study"><summary>Research status &amp; collaboration<span class="expand-icon" aria-hidden="true"></span></summary><div class="case-body"><dl><dt>Research focus</dt><dd>The behavior of concrete slabs.</dd><dt>Collaboration</dt><dd>A collaborative research project. I am contributing to manuscript preparation with a research collaborator.</dd><dt>Current stage</dt><dd>The research work has finished; manuscript writing is underway.</dd><dt>Scope of this overview</dt><dd>Coauthor names, detailed contributions, methods and findings are not presented here. These will be shared only with the collaborators' agreement.</dd></dl></div></details></div></article>
+    </div></section>
 
-            <div class="level-1-nodes">
-                <div class="branch">
-                    <div class="node">Research</div>
-                    <div class="vertical-line"></div>
-                    <div class="level-2-nodes">
-                        <div class="branch">
-                            <div class="node"><a href="research/digitalization_in_engineering/">Digitalization in Engineering</a></div>
-                            <div class="vertical-line"></div>
-                            <div class="level-3-nodes">
-                                <div class="node"><a href="research/digitalization_in_engineering/iot_shm/">IoT & SHM</a></div>
-                                <div class="node"><a href="research/digitalization_in_engineering/bim_lca/">BIM & LCA</a></div>
-                                <div class="node"><a href="research/digitalization_in_engineering/ai_ml/">AI & ML</a></div>
-                            </div>
-                        </div>
-                        <div class="branch">
-                            <div class="level-3-nodes">
-                                <div class="node"><a href="research/structural_analysis/">Structural Analysis</a></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+    <section class="section shell lab-section" id="lab" aria-labelledby="lab-title">
+      <div class="section-heading"><div><p class="eyebrow">Product Lab</p><h2 id="lab-title">Ideas beyond infrastructure.</h2></div><p>A smaller space for applying the same curiosity to movement, learning and sound.</p></div>
+      <div class="lab-grid">
+        <article class="lab-card"><span class="lab-symbol" aria-hidden="true">/ /</span><p class="eyebrow">Computer vision</p><h3>Calis</h3><p>Collaborative product work exploring movement evaluation and exercise feedback.</p><details class="case-study"><summary>My focus<span class="expand-icon" aria-hidden="true"></span></summary><div class="case-body"><p>My contribution centers on movement evaluation and algorithm validation within a collaborative product team, connecting computer vision with practical exercise feedback.</p></div></details></article>
+        <article class="lab-card"><span class="lab-symbol pen-symbol" aria-hidden="true">Aa</span><p class="eyebrow">Language &amp; learning</p><h3>Pass the Pen</h3><p>An exploration of collaborative writing and interactive learning, informed by language teaching.</p><details class="case-study"><summary>My focus<span class="expand-icon" aria-hidden="true"></span></summary><div class="case-body"><p>Connecting teaching experience with independent product development for language learners, with a focus on learning through writing and interaction.</p></div></details></article>
+        <article class="lab-card"><span class="lab-symbol vocal-symbol" aria-hidden="true">∿</span><p class="eyebrow">Music &amp; signal processing</p><h3>Vocal Lab</h3><p>Exploring pitch analysis and interactive practice at the intersection of music and software.</p><details class="case-study"><summary>My focus<span class="expand-icon" aria-hidden="true"></span></summary><div class="case-body"><p>Audio frequency analysis, pitch-detection approaches and interactive singing exercises: product exploration connecting signal processing with musical practice.</p></div></details></article>
+      </div>
+    </section>
 
-                <div class="branch">
-                    <div class="node">Projects</div>
-                    <div class="vertical-line"></div>
-                    <div class="level-2-nodes">
-                        <div class="branch">
-                            <div class="level-3-nodes">
-                                <div class="node"><a href="projects/newprojects/">New Projects</a></div>
-                            </div>
-                        </div>
-                        <div class="branch">
-                            <div class="level-3-nodes">
-                                <div class="node"><a href="projects/oldprojects/">Old Projects</a></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="branch">
-                    <div class="node">Other Thoughts</div>
-                    <div class="vertical-line"></div>
-                    <div class="level-2-nodes">
-                        <div class="branch">
-                            <div class="level-3-nodes">
-                                <div class="node"><a href="other_thoughts/digital_societies/">Digital Societies</a></div>
-                            </div>
-                        </div>
-                        <div class="branch">
-                            <div class="level-3-nodes">
-                                <div class="node"><a href="other_thoughts/semantics_language/">Semantics & Language</a></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-    <footer>
-        <p>&copy; 2025 Kamran Mosleh Khorrami</p>
-    </footer>
+    <section class="about-section" id="about" aria-labelledby="about-title"><div class="shell about-grid section">
+      <div><p class="eyebrow">About / Professional perspective</p><h2 id="about-title">An engineering foundation.<br>A systems perspective.</h2></div>
+      <div class="about-copy"><p class="lead">My work bridges structural engineering, digital transformation and the development of intelligent systems.</p><p>I am interested in how engineering knowledge and data can work together to make technology useful in practice — whether that means understanding a structure, connecting information or building a tool.</p><ul class="expertise-list"><li>Structural engineering &amp; nonlinear analysis</li><li>Digital twins &amp; openBIM</li><li>Structural health monitoring &amp; sensor data</li><li>Applied AI &amp; digital product development</li></ul><div id="cv" class="cv-panel"><h3>CV &amp; professional background</h3><p>For my current CV and a conversation about relevant experience, please get in touch.</p><a class="text-link" href="mailto:kamranmkh@gmail.com?subject=CV%20request">Request my CV</a></div></div>
+    </div></section>
+    <section class="section shell contact-section" id="contact" aria-labelledby="contact-title"><div><p class="eyebrow">Contact</p><h2 id="contact-title">Let’s connect<br>engineering and ideas.</h2><p>For engineering, R&amp;D and research conversations.</p></div><a class="contact-email" href="mailto:kamranmkh@gmail.com">kamranmkh@gmail.com</a></section>
+  </main>
+  <footer class="site-footer shell"><p>© 2026 Kamran Mosleh</p><p>Engineering &amp; Digital Technology</p><a href="#main">Back to top</a></footer>
 </body>
 </html>

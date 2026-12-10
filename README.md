@@ -1,91 +1,31 @@
-# KamranMosleh.github.io
-Structure of my website:
-KamranMosleh.github.io/
+# Kamran Mosleh — portfolio
 
-├── index.html         (Homepage)
+A buildless HTML/CSS portfolio for engineering, digital technology and applied research.
 
-├── images/
-│   └── homepage_banner.png
+## Local preview
 
-├── projects/
+From this directory, run `python -m http.server 8765 --bind 127.0.0.1`, then open `http://127.0.0.1:8765`.
 
-│   ├── index.html
+No package installation, external fonts, analytics or JavaScript is required. Native HTML disclosures expose the project summaries and support keyboard use.
 
-│   ├── newprojects/
+## Structure
 
-│   │   ├── index.html
+- `index.html`: Work, Applied Research, Product Lab, About, CV request and Contact.
+- `css/style.css`: shared responsive styles, focus states, reduced-motion and print support.
+- `research/digitalization_in_engineering/index.html`: retained existing engineering note with repaired navigation and asset paths.
+- `projects/project1.html`: compatibility page replacing the former sample project.
+- `scripts/check_site.py`: local link, markup and content-boundary checks. Run `python scripts/check_site.py`.
 
-│   │   ├── [project1.html]
+The original image files are retained but are not used in the redesigned pages. The homepage illustration is an original abstract SVG, explicitly labeled conceptual; it is not a project screenshot or measured data.
 
-│   │   └── images/
+## Content rules
 
-│   └── oldprojects/
+Keep underlying project repositories private. Never add their source code or repository URLs to portfolio pages, assets or downloads. Only use approved, sanitized project descriptions and media. Respect employer/client IP, separate personal contributions from team achievements, and obtain consent before adding collaborators' names, affiliations or logos. Keep clearance evidence outside this public repository.
 
-│       ├── index.html
+Slab Research must retain the status **Research completed; manuscript in preparation** until a new milestone is confirmed. It is collaborative concrete-slab research, not a publication entry. Do not invent results, methods, authorship order, a venue or DOI. Coauthor names and research material require consent.
 
-│       ├── [projectA.html]
+The CV action currently requests the current CV by email. Replace it with a download only when an approved public CV is supplied. Do not fabricate a CV or publish personal planning notes.
 
-│       └── images/
+## Release boundary
 
-├── research/
-
-│   ├── index.html
-
-│   ├── digitalization_in_engineering/
-
-│   │   ├── index.html
-
-│   │   ├── iot_shm/
-
-│   │   │   ├── index.html
-
-│   │   │   ├── [iot_shm_topic1.html]
-
-│   │   │   └── images/
-
-│   │   ├── bim_lca/
-
-│   │   │   ├── index.html
-
-│   │   │   ├── [bim_lca_topic1.html]
-
-│   │   │   └── images/
-
-│   │   └── ai_ml/
-
-│   │       ├── index.html
-
-│   │       ├── [ai_ml_topic1.html]
-
-│   │       └── images/
-
-│   └── structural_analysis/
-
-│       ├── index.html
-
-│       ├── [sa_topic1.html]
-
-│       └── images/
-
-├── other_thoughts/
-
-│   ├── index.html
-
-│   ├── digital_societies/
-
-│   │   ├── index.html
-
-│   │   ├── [ds_thought1.html]
-
-│   │   └── images/
-
-│   └── semantics_language/
-
-│       ├── index.html
-
-│       ├── [sl_thought1.html]
-
-│       └── images/
-
-└── css/
-    └── style.css
+The redesign is being prepared on the existing `feat/1-strategic-portfolio-redesign` branch. Local preview and checks do not publish the site. No deployment workflow has been added or invoked. Review copy, project permissions, attribution and product maturity before authorizing a release; confirm the repository's Pages configuration at that time.
