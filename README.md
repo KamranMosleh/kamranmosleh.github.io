@@ -6,12 +6,13 @@ A buildless HTML/CSS portfolio for engineering, digital technology and applied r
 
 From this directory, run `python -m http.server 8765 --bind 127.0.0.1`, then open `http://127.0.0.1:8765`.
 
-No package installation, external fonts, analytics or JavaScript is required. Native HTML disclosures expose the project summaries and support keyboard use.
+No package installation, external fonts or analytics are required. Native HTML disclosures and links work without JavaScript. A small local script enhances the responsive project map with branch navigation and a position indicator.
 
 ## Structure
 
 - `index.html`: Work, Applied Research, Product Lab, About, CV request and Contact.
 - `css/style.css`: shared responsive styles, focus states, reduced-motion and print support.
+- `js/project-map.js`: synchronizes the mobile branch selector with horizontal scrolling.
 - `research/digitalization_in_engineering/index.html`: retained existing engineering note with repaired navigation and asset paths.
 - `projects/project1.html`: compatibility page replacing the former sample project.
 - `scripts/check_site.py`: local link, markup and content-boundary checks. Run `python scripts/check_site.py`.

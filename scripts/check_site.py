@@ -33,8 +33,10 @@ class Page(HTMLParser):
                 self.links.append(attrs[attr])
         if tag == 'img' and 'alt' not in attrs:
             self.errors.append('Image missing alt attribute')
-        if tag == 'script' or (tag == 'form' and attrs.get('action')):
-            self.errors.append('Unexpected executable script or external form: review before allowing')
+        if tag == 'script' and (attrs.get('src') != 'js/project-map.js' or 'defer' not in attrs):
+            self.errors.append('Unexpected script: review before allowing')
+        if tag == 'form' and attrs.get('action'):
+            self.errors.append('Unexpected external form: review before allowing')
         if tag not in VOID:
             self.stack.append(tag)
 
