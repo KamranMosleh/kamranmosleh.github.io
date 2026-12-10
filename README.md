@@ -6,16 +6,18 @@ A buildless HTML/CSS portfolio for engineering, digital technology and applied r
 
 From this directory, run `python -m http.server 8765 --bind 127.0.0.1`, then open `http://127.0.0.1:8765`.
 
-No package installation, external fonts or analytics are required. Native HTML disclosures and links work without JavaScript. A small local script enhances the responsive project map with branch navigation and a position indicator.
+No package installation, external fonts or analytics are required. Native HTML disclosures and links work without JavaScript. Dark mode is the default; the local theme script allows visitors to choose light mode and remember that choice on this browser. The project map has a separate local script for branch navigation and a position indicator.
 
 ## Structure
 
 - `index.html`: Work, Applied Research, Product Lab, About, CV request and Contact.
 - `css/style.css`: shared responsive styles, focus states, reduced-motion and print support.
 - `js/project-map.js`: synchronizes the mobile branch selector with horizontal scrolling.
+- `js/theme.js`: applies the saved theme before render and controls the site-wide theme switch.
 - `research/digitalization_in_engineering/index.html`: retained existing engineering note with repaired navigation and asset paths.
 - `projects/project1.html`: compatibility page replacing the former sample project.
 - `scripts/check_site.py`: local link, markup and content-boundary checks. Run `python scripts/check_site.py`.
+- `scripts/check_theme.js`: theme preference regression checks. Run `node scripts/check_theme.js`.
 
 The original image files are retained but are not used in the redesigned pages. The homepage illustration is an original abstract SVG, explicitly labeled conceptual; it is not a project screenshot or measured data.
 
