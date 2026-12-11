@@ -1,3 +1,7 @@
+<p>
+  <a href="https://kamranmosleh.github.io/" aria-label="Visit the portfolio"><img src="images/portfolio-logo.png" alt="Kamran Mosleh portfolio logo (KM)" width="48" height="48"></a>
+</p>
+
 # Kamran Mosleh — portfolio
 
 A buildless HTML/CSS portfolio for engineering, digital technology and applied research.
