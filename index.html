@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#0e1823">
   <title>Kamran Mosleh — Engineering &amp; Digital Technology</title>
   <link rel="icon" href="favicon.ico" type="image/x-icon">
-  <script src="js/theme.js?v=1"></script><link rel="stylesheet" href="css/style.css?v=dark-theme-1">
+  <script src="js/theme.js?v=1"></script><link rel="stylesheet" href="css/style.css?v=product-lab-2">
   <script src="js/project-map.js" defer></script>
 </head>
 <body>
@@ -99,6 +99,9 @@
                   <a href="#calis">Calis</a>
                 </li>
                 <li>
+                  <a href="#tournament-predictor">Tournament Predictor</a>
+                </li>
+                <li>
                   <a href="#pass-the-pen">Pass the Pen</a>
                 </li>
                 <li>
@@ -135,7 +138,171 @@
 
     <section class="research-section" id="research" aria-labelledby="research-title"><div class="shell section">
       <div class="section-heading"><div><p class="eyebrow">Applied research</p><h2 id="research-title">Understanding how<br>structures behave.</h2></div><p>Structural mechanics, monitoring and computational methods — with a focus on engineering questions.</p></div>
-      <article class="research-row" id="shm"><div class="research-meta"><span class="topic">Monitoring &amp; systems</span><span class="status">MSc thesis research</span></div><div class="research-content"><h3>Event-Driven SHM Platform</h3><p>A thesis platform that brings event-driven software architecture to structural health monitoring and vibration-data analysis.</p><details class="case-study"><summary>Research overview<span class="expand-icon" aria-hidden="true"></span></summary><div class="case-body"><dl><dt>Research context</dt><dd>Organizing the flow from structural measurements to analysis in a monitoring system.</dd><dt>My contribution</dt><dd>Thesis work connecting structural health monitoring with software architecture and vibration-data processing.</dd><dt>Approach</dt><dd>An event-driven platform that separates the handling of data from its analysis.</dd><dt>Evidence and scope</dt><dd>This overview describes the thesis platform. It makes no claim of field deployment or independently validated performance.</dd></dl></div></details></div></article>
+      <article class="research-row" id="shm"><div class="research-meta"><span class="topic">Monitoring &amp; systems</span><span class="status">MSc thesis research</span></div><div class="research-content"><h3>Event-Driven SHM Platform</h3><p>A thesis platform that brings event-driven software architecture to structural health monitoring and vibration-data analysis.</p><details class="case-study"><summary>Research overview<span class="expand-icon" aria-hidden="true"></span></summary><div class="case-body"><dl><dt>Research context</dt><dd>Organizing the flow from structural measurements to analysis in a monitoring system.</dd><dt>My contribution</dt><dd>Thesis work connecting structural health monitoring with software architecture and vibration-data processing.</dd><dt>Approach</dt><dd>An event-driven platform that separates the handling of data from its analysis.</dd><dt>Evidence and scope</dt><dd>This overview describes the thesis platform. It makes no claim of field deployment or independently validated performance.</dd></dl></div></details></div>
+      <section class="shm-visuals" aria-labelledby="shm-visuals-title">
+  <div class="shm-visual-heading"><div><p class="eyebrow">Illustrated research workflow</p><h4 id="shm-visuals-title">From vibration signals to insight.</h4></div><p>Conceptual architecture and illustrative synthetic examples.</p></div>
+  <figure class="shm-architecture shm-figure" aria-labelledby="shm-architecture-title">
+    <div class="shm-figure-header"><h4 id="shm-architecture-title">Event-driven architecture</h4><span class="figure-badge">Conceptual diagram</span></div>
+    <ol class="shm-stages" aria-label="Conceptual data flow"><li class="shm-stage"><div class="stage-top"><span class="stage-index">01</span><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false" class="stage-icon"><path d="M3 18h26M7 18V9h18v9M9 9l7-5 7 5"/><circle cx="16" cy="13" r="2.5"/></svg></div>
+      <div class="stage-copy"><p class="stage-verb">Measure</p><h4>Sensor</h4><p>Acceleration signal</p></div></li><li class="shm-stage"><div class="stage-top"><span class="stage-index">02</span><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false" class="stage-icon"><rect x="4" y="6" width="24" height="20" rx="3"/><path d="M7 17h4l3-7 4 12 4-5h3"/></svg></div>
+      <div class="stage-copy"><p class="stage-verb">Capture</p><h4>Acquisition</h4><p>Sample &amp; package</p></div></li><li class="shm-stage"><div class="stage-top"><span class="stage-index">03</span><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false" class="stage-icon"><rect x="4" y="5" width="24" height="6" rx="2"/><rect x="4" y="13" width="24" height="6" rx="2"/><rect x="4" y="21" width="24" height="6" rx="2"/><path d="M8 8h3M8 16h3M8 24h3"/></svg></div>
+      <div class="stage-copy"><p class="stage-verb">Transport</p><h4>Event stream</h4><p>Publish / subscribe</p></div></li><li class="shm-stage"><div class="stage-top"><span class="stage-index">04</span><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false" class="stage-icon"><rect x="7" y="7" width="18" height="18" rx="2"/><path d="M12 20v-5m4 5v-9m4 9v-4M11 3v4m10-4v4M11 25v4m10-4v4M3 11h4m-4 10h4m18-10h4m-4 10h4"/></svg></div>
+      <div class="stage-copy"><p class="stage-verb">Analyze</p><h4>Analysis worker</h4><p>Time domain &amp; FFT</p></div></li><li class="shm-stage"><div class="stage-top"><span class="stage-index">05</span><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false" class="stage-icon"><rect x="3" y="5" width="26" height="19" rx="3"/><path d="M6 17h4l4-6 4 8 4-5h4M16 24v5m-6 0h12"/></svg></div>
+      <div class="stage-copy"><p class="stage-verb">Review</p><h4>Visualization</h4><p>Signals &amp; spectra</p></div></li></ol>
+    <figcaption>Illustrative data flow: measurements become events, a separate analysis stage extracts signal features, and the results are presented for interpretation. This is a high-level concept, not a disclosure of the actual implementation.</figcaption>
+  </figure>
+  <div class="shm-synthetic-note"><div><span class="figure-badge synthetic-badge">Synthetic data · not measured</span><p>Three sinusoids at 3, 7.5 and 12 Hz plus seeded Gaussian noise. No structural or thesis measurements are used.</p></div><ul class="shm-metrics"><li><strong>128 Hz</strong><span>Sample rate</span></li><li><strong>4.0 s</strong><span>Record length</span></li><li><strong>0.25 Hz</strong><span>FFT bin spacing</span></li></ul></div>
+  <div class="shm-chart-grid">
+    <figure class="shm-figure shm-chart-card" aria-labelledby="shm-time-heading">
+      <div class="shm-figure-header"><h4 id="shm-time-heading">Time series</h4><span class="figure-badge">Synthetic signal</span></div>
+      <svg class="shm-chart" viewBox="0 0 420 244" role="img" aria-labelledby="shm-time-title shm-time-desc" xmlns="http://www.w3.org/2000/svg">
+<title id="shm-time-title">Synthetic acceleration time series</title><desc id="shm-time-desc">Illustrative, non-measured acceleration from zero to four seconds, sampled at 128 hertz.</desc>
+<text class="chart-axis-title" x="52" y="19">Acceleration (m/s²)</text>
+<path class="chart-grid" d="M52 194.00H405"/>
+<text class="chart-tick" x="44" y="198.00" text-anchor="end">−1</text>
+<path class="chart-grid" d="M52 156.00H405"/>
+<text class="chart-tick" x="44" y="160.00" text-anchor="end">−0.5</text>
+<path class="chart-zero" d="M52 118.00H405"/>
+<text class="chart-tick" x="44" y="122.00" text-anchor="end">0</text>
+<path class="chart-grid" d="M52 80.00H405"/>
+<text class="chart-tick" x="44" y="84.00" text-anchor="end">0.5</text>
+<path class="chart-grid" d="M52 42.00H405"/>
+<text class="chart-tick" x="44" y="46.00" text-anchor="end">1</text>
+<path class="chart-grid" d="M52.00 42V194"/>
+<text class="chart-tick" x="52.00" y="212" text-anchor="middle">0</text>
+<path class="chart-grid" d="M140.25 42V194"/>
+<text class="chart-tick" x="140.25" y="212" text-anchor="middle">1</text>
+<path class="chart-grid" d="M228.50 42V194"/>
+<text class="chart-tick" x="228.50" y="212" text-anchor="middle">2</text>
+<path class="chart-grid" d="M316.75 42V194"/>
+<text class="chart-tick" x="316.75" y="212" text-anchor="middle">3</text>
+<path class="chart-grid" d="M405.00 42V194"/>
+<text class="chart-tick" x="405.00" y="212" text-anchor="middle">4</text>
+<path class="chart-axis" d="M52 42V194H405"/>
+<polyline class="chart-signal" points="52.00,99.15 52.69,86.15 53.38,87.11 54.07,78.58 54.76,84.14 55.45,91.28 56.14,95.13 56.83,95.15 57.52,95.99 58.21,93.56 58.89,88.38 59.58,87.17 60.27,88.62 60.96,90.19 61.65,91.86 62.34,95.89 63.03,95.90 63.72,92.15 64.41,91.50 65.10,92.56 65.79,90.03 66.48,90.77 67.17,101.79 67.86,114.90 68.55,129.27 69.24,143.23 69.93,164.81 70.62,169.40 71.30,180.15 71.99,174.13 72.68,170.62 73.37,154.32 74.06,146.13 74.75,137.83 75.44,138.84 76.13,133.28 76.82,137.02 77.51,137.78 78.20,135.11 78.89,132.26 79.58,130.51 80.27,128.34 80.96,124.79 81.65,115.93 82.34,116.90 83.03,116.21 83.71,111.59 84.40,116.86 85.09,101.92 85.78,90.74 86.47,82.36 87.16,71.04 87.85,63.22 88.54,51.22 89.23,53.48 89.92,57.35 90.61,68.69 91.30,81.29 91.99,93.46 92.68,111.29 93.37,121.61 94.06,126.50 94.75,127.56 95.44,127.81 96.12,125.17 96.81,119.28 97.50,126.22 98.19,127.62 98.88,136.00 99.57,136.36 100.26,144.13 100.95,142.47 101.64,134.72 102.33,142.54 103.02,139.78 103.71,145.69 104.40,153.83 105.09,162.95 105.78,164.89 106.47,172.87 107.16,167.40 107.85,166.43 108.54,151.77 109.22,134.17 109.91,116.65 110.60,104.86 111.29,91.38 111.98,83.56 112.67,84.02 113.36,82.62 114.05,87.39 114.74,98.43 115.43,100.48 116.12,99.15 116.81,93.53 117.50,85.73 118.19,89.98 118.88,87.61 119.57,92.14 120.26,94.28 120.95,98.92 121.63,94.90 122.32,91.67 123.01,92.98 123.70,85.80 124.39,87.93 125.08,90.85 125.77,96.35 126.46,108.31 127.15,122.23 127.84,144.63 128.53,164.48 129.22,169.97 129.91,177.92 130.60,176.05 131.29,165.84 131.98,164.16 132.67,149.36 133.36,140.52 134.04,136.35 134.73,132.31 135.42,136.56 136.11,138.12 136.80,133.91 137.49,133.51 138.18,128.68 138.87,127.59 139.56,119.53 140.25,121.29 140.94,121.58 141.63,123.63 142.32,120.71 143.01,113.73 143.70,115.02 144.39,103.91 145.08,85.43 145.77,75.42 146.46,60.27 147.14,58.43 147.83,58.63 148.52,50.89 149.21,67.63 149.90,76.87 150.59,91.46 151.28,108.38 151.97,112.28 152.66,118.56 153.35,123.46 154.04,124.53 154.73,122.58 155.42,125.44 156.11,124.42 156.80,127.22 157.49,133.53 158.18,133.32 158.87,142.58 159.55,141.61 160.24,146.72 160.93,139.47 161.62,139.95 162.31,143.58 163.00,143.27 163.69,156.08 164.38,168.68 165.07,164.42 165.76,174.87 166.45,165.41 167.14,154.69 167.83,143.53 168.52,119.81 169.21,105.64 169.90,91.52 170.59,86.40 171.28,78.19 171.96,85.50 172.65,92.11 173.34,88.16 174.03,96.26 174.72,95.86 175.41,89.51 176.10,89.02 176.79,87.88 177.48,85.47 178.17,90.74 178.86,88.70 179.55,90.09 180.24,92.63 180.93,95.15 181.62,102.84 182.31,88.81 183.00,88.22 183.69,90.49 184.38,92.77 185.06,104.44 185.75,119.21 186.44,140.70 187.13,157.30 187.82,165.91 188.51,174.80 189.20,176.39 189.89,172.22 190.58,163.36 191.27,154.51 191.96,145.12 192.65,138.35 193.34,133.25 194.03,136.51 194.72,133.89 195.41,135.00 196.10,135.77 196.79,134.83 197.47,128.65 198.16,122.92 198.85,124.35 199.54,119.02 200.23,118.14 200.92,119.76 201.61,118.44 202.30,117.23 202.99,108.85 203.68,99.30 204.37,83.81 205.06,70.49 205.75,59.79 206.44,51.63 207.13,53.75 207.82,62.23 208.51,74.29 209.20,90.06 209.88,102.05 210.57,113.92 211.26,116.76 211.95,120.48 212.64,120.87 213.33,117.99 214.02,125.78 214.71,121.34 215.40,123.68 216.09,128.50 216.78,128.56 217.47,131.13 218.16,137.43 218.85,138.97 219.54,143.70 220.23,144.33 220.92,141.99 221.61,149.05 222.29,159.50 222.98,164.10 223.67,169.17 224.36,170.23 225.05,170.12 225.74,161.60 226.43,146.72 227.12,129.02 227.81,115.06 228.50,94.82 229.19,80.97 229.88,79.90 230.57,86.15 231.26,85.58 231.95,95.20 232.64,99.16 233.33,94.21 234.02,95.07 234.71,94.79 235.39,95.85 236.08,91.92 236.77,88.02 237.46,89.88 238.15,90.46 238.84,90.20 239.53,95.72 240.22,92.36 240.91,91.52 241.60,90.22 242.29,89.42 242.98,89.96 243.67,103.91 244.36,111.47 245.05,127.05 245.74,147.99 246.43,162.24 247.12,176.74 247.80,170.60 248.49,171.99 249.18,167.05 249.87,157.76 250.56,147.15 251.25,142.59 251.94,135.73 252.63,137.56 253.32,134.32 254.01,138.36 254.70,134.08 255.39,134.91 256.08,130.34 256.77,118.79 257.46,120.46 258.15,119.06 258.84,118.36 259.53,120.89 260.21,114.51 260.90,110.43 261.59,108.56 262.28,94.66 262.97,86.96 263.66,77.96 264.35,63.19 265.04,56.68 265.73,53.03 266.42,55.62 267.11,70.39 267.80,82.26 268.49,96.36 269.18,111.76 269.87,121.41 270.56,123.60 271.25,122.66 271.94,125.61 272.62,124.74 273.31,123.09 274.00,123.87 274.69,129.75 275.38,133.65 276.07,137.42 276.76,142.39 277.45,141.09 278.14,142.20 278.83,136.77 279.52,144.13 280.21,145.69 280.90,152.41 281.59,164.19 282.28,171.64 282.97,173.58 283.66,169.70 284.35,166.04 285.04,153.67 285.72,143.12 286.41,118.70 287.10,100.75 287.79,88.43 288.48,81.89 289.17,82.62 289.86,85.02 290.55,86.74 291.24,93.59 291.93,101.81 292.62,93.02 293.31,96.71 294.00,87.48 294.69,84.46 295.38,86.25 296.07,86.91 296.76,86.55 297.45,96.65 298.13,94.15 298.82,93.56 299.51,94.61 300.20,84.17 300.89,90.00 301.58,92.70 302.27,97.01 302.96,106.86 303.65,126.88 304.34,144.09 305.03,157.05 305.72,174.07 306.41,178.35 307.10,178.21 307.79,171.43 308.48,161.61 309.17,146.48 309.86,140.62 310.54,137.52 311.23,135.88 311.92,133.02 312.61,135.17 313.30,134.30 313.99,131.75 314.68,135.06 315.37,134.14 316.06,123.91 316.75,120.33 317.44,118.00 318.13,119.81 318.82,118.40 319.51,114.42 320.20,109.50 320.89,99.17 321.58,96.80 322.27,82.06 322.96,61.15 323.64,54.18 324.33,49.98 325.02,55.68 325.71,65.13 326.40,76.58 327.09,94.54 327.78,109.93 328.47,119.37 329.16,122.37 329.85,123.23 330.54,120.06 331.23,122.10 331.92,121.27 332.61,119.29 333.30,129.01 333.99,133.82 334.68,137.01 335.37,139.04 336.05,135.02 336.74,141.65 337.43,137.31 338.12,143.19 338.81,143.93 339.50,149.22 340.19,157.17 340.88,164.17 341.57,173.34 342.26,168.55 342.95,164.90 343.64,158.53 344.33,139.85 345.02,126.37 345.71,106.33 346.40,96.15 347.09,82.69 347.78,73.77 348.46,79.30 349.15,85.43 349.84,94.35 350.53,94.11 351.22,92.83 351.91,94.86 352.60,91.70 353.29,94.07 353.98,90.59 354.67,93.72 355.36,85.61 356.05,91.79 356.74,92.71 357.43,95.15 358.12,96.76 358.81,89.82 359.50,90.22 360.19,92.09 360.88,94.69 361.56,104.85 362.25,120.23 362.94,138.82 363.63,156.04 364.32,166.88 365.01,171.75 365.70,181.03 366.39,174.41 367.08,164.89 367.77,155.03 368.46,147.12 369.15,133.90 369.84,134.66 370.53,137.76 371.22,140.99 371.91,137.15 372.60,132.11 373.29,133.06 373.97,135.79 374.66,128.88 375.35,121.16 376.04,116.35 376.73,117.94 377.42,117.61 378.11,113.94 378.80,109.76 379.49,107.72 380.18,94.05 380.87,84.72 381.56,71.86 382.25,56.78 382.94,56.40 383.63,52.80 384.32,59.46 385.01,70.08 385.70,90.11 386.38,100.51 387.07,113.68 387.76,117.13 388.45,126.53 389.14,127.75 389.83,122.19 390.52,124.82 391.21,126.58 391.90,123.29 392.59,128.62 393.28,142.49 393.97,140.33 394.66,142.99 395.35,139.00 396.04,136.80 396.73,135.88 397.42,141.97 398.11,151.76 398.79,158.97 399.48,166.31 400.17,168.82 400.86,169.35 401.55,174.93 402.24,159.27 402.93,144.26 403.62,128.64 404.31,103.36"/>
+<text class="chart-axis-title" x="228.5" y="235" text-anchor="middle">Time (s)</text></svg>
+      <figcaption>Acceleration versus time over 512 samples. The mixed vibration components form a repeating waveform with additive noise.</figcaption>
+    </figure>
+    <figure class="shm-figure shm-chart-card" aria-labelledby="shm-fft-heading">
+      <div class="shm-figure-header"><h4 id="shm-fft-heading">FFT spectrum</h4><span class="figure-badge">Same synthetic signal</span></div>
+      <svg class="shm-chart" viewBox="0 0 420 244" role="img" aria-labelledby="shm-fft-title shm-fft-desc" xmlns="http://www.w3.org/2000/svg">
+<title id="shm-fft-title">One-sided FFT amplitude spectrum</title><desc id="shm-fft-desc">Spectrum of the same synthetic signal, showing peaks at 3, 7.5 and 12 hertz. The display is limited to 20 hertz.</desc>
+<text class="chart-axis-title" x="52" y="19">Amplitude (m/s²)</text>
+<path class="chart-grid" d="M52 194.00H405"/>
+<text class="chart-tick" x="44" y="198.00" text-anchor="end">0</text>
+<path class="chart-grid" d="M52 143.33H405"/>
+<text class="chart-tick" x="44" y="147.33" text-anchor="end">0.2</text>
+<path class="chart-grid" d="M52 92.67H405"/>
+<text class="chart-tick" x="44" y="96.67" text-anchor="end">0.4</text>
+<path class="chart-grid" d="M52 42.00H405"/>
+<text class="chart-tick" x="44" y="46.00" text-anchor="end">0.6</text>
+<path class="chart-grid" d="M52.00 42V194"/>
+<text class="chart-tick" x="52.00" y="212" text-anchor="middle">0</text>
+<path class="chart-grid" d="M140.25 42V194"/>
+<text class="chart-tick" x="140.25" y="212" text-anchor="middle">5</text>
+<path class="chart-grid" d="M228.50 42V194"/>
+<text class="chart-tick" x="228.50" y="212" text-anchor="middle">10</text>
+<path class="chart-grid" d="M316.75 42V194"/>
+<text class="chart-tick" x="316.75" y="212" text-anchor="middle">15</text>
+<path class="chart-grid" d="M405.00 42V194"/>
+<text class="chart-tick" x="405.00" y="212" text-anchor="middle">20</text>
+<path class="chart-axis" d="M52 42V194H405"/>
+<path class="chart-spectrum" d="M52.00 194V194.00"/>
+<path class="chart-spectrum" d="M56.41 194V193.68"/>
+<path class="chart-spectrum" d="M60.83 194V193.96"/>
+<path class="chart-spectrum" d="M65.24 194V193.41"/>
+<path class="chart-spectrum" d="M69.65 194V192.58"/>
+<path class="chart-spectrum" d="M74.06 194V193.73"/>
+<path class="chart-spectrum" d="M78.47 194V193.90"/>
+<path class="chart-spectrum" d="M82.89 194V193.66"/>
+<path class="chart-spectrum" d="M87.30 194V192.28"/>
+<path class="chart-spectrum" d="M91.71 194V192.88"/>
+<path class="chart-spectrum" d="M96.12 194V193.67"/>
+<path class="chart-spectrum" d="M100.54 194V193.28"/>
+<path class="chart-spectrum" d="M104.95 194V68.05"/>
+<path class="chart-spectrum" d="M109.36 194V192.58"/>
+<path class="chart-spectrum" d="M113.78 194V193.59"/>
+<path class="chart-spectrum" d="M118.19 194V193.28"/>
+<path class="chart-spectrum" d="M122.60 194V193.11"/>
+<path class="chart-spectrum" d="M127.01 194V192.69"/>
+<path class="chart-spectrum" d="M131.43 194V193.60"/>
+<path class="chart-spectrum" d="M135.84 194V193.04"/>
+<path class="chart-spectrum" d="M140.25 194V192.67"/>
+<path class="chart-spectrum" d="M144.66 194V193.53"/>
+<path class="chart-spectrum" d="M149.07 194V192.58"/>
+<path class="chart-spectrum" d="M153.49 194V192.72"/>
+<path class="chart-spectrum" d="M157.90 194V193.63"/>
+<path class="chart-spectrum" d="M162.31 194V193.74"/>
+<path class="chart-spectrum" d="M166.73 194V193.29"/>
+<path class="chart-spectrum" d="M171.14 194V192.69"/>
+<path class="chart-spectrum" d="M175.55 194V193.44"/>
+<path class="chart-spectrum" d="M179.96 194V193.57"/>
+<path class="chart-spectrum" d="M184.38 194V133.54"/>
+<path class="chart-spectrum" d="M188.79 194V193.86"/>
+<path class="chart-spectrum" d="M193.20 194V193.84"/>
+<path class="chart-spectrum" d="M197.61 194V193.37"/>
+<path class="chart-spectrum" d="M202.03 194V192.85"/>
+<path class="chart-spectrum" d="M206.44 194V192.78"/>
+<path class="chart-spectrum" d="M210.85 194V193.24"/>
+<path class="chart-spectrum" d="M215.26 194V193.75"/>
+<path class="chart-spectrum" d="M219.67 194V192.67"/>
+<path class="chart-spectrum" d="M224.09 194V193.23"/>
+<path class="chart-spectrum" d="M228.50 194V193.39"/>
+<path class="chart-spectrum" d="M232.91 194V193.51"/>
+<path class="chart-spectrum" d="M237.33 194V192.91"/>
+<path class="chart-spectrum" d="M241.74 194V193.33"/>
+<path class="chart-spectrum" d="M246.15 194V193.63"/>
+<path class="chart-spectrum" d="M250.56 194V192.73"/>
+<path class="chart-spectrum" d="M254.97 194V193.32"/>
+<path class="chart-spectrum" d="M259.39 194V192.86"/>
+<path class="chart-spectrum" d="M263.80 194V160.34"/>
+<path class="chart-spectrum" d="M268.21 194V193.13"/>
+<path class="chart-spectrum" d="M272.62 194V193.37"/>
+<path class="chart-spectrum" d="M277.04 194V193.79"/>
+<path class="chart-spectrum" d="M281.45 194V192.78"/>
+<path class="chart-spectrum" d="M285.86 194V192.40"/>
+<path class="chart-spectrum" d="M290.27 194V193.31"/>
+<path class="chart-spectrum" d="M294.69 194V193.13"/>
+<path class="chart-spectrum" d="M299.10 194V193.33"/>
+<path class="chart-spectrum" d="M303.51 194V193.01"/>
+<path class="chart-spectrum" d="M307.92 194V193.58"/>
+<path class="chart-spectrum" d="M312.34 194V192.11"/>
+<path class="chart-spectrum" d="M316.75 194V193.28"/>
+<path class="chart-spectrum" d="M321.16 194V193.66"/>
+<path class="chart-spectrum" d="M325.57 194V193.12"/>
+<path class="chart-spectrum" d="M329.99 194V192.89"/>
+<path class="chart-spectrum" d="M334.40 194V192.44"/>
+<path class="chart-spectrum" d="M338.81 194V192.27"/>
+<path class="chart-spectrum" d="M343.22 194V193.19"/>
+<path class="chart-spectrum" d="M347.64 194V193.49"/>
+<path class="chart-spectrum" d="M352.05 194V192.83"/>
+<path class="chart-spectrum" d="M356.46 194V193.73"/>
+<path class="chart-spectrum" d="M360.88 194V193.34"/>
+<path class="chart-spectrum" d="M365.29 194V193.29"/>
+<path class="chart-spectrum" d="M369.70 194V193.25"/>
+<path class="chart-spectrum" d="M374.11 194V193.32"/>
+<path class="chart-spectrum" d="M378.53 194V193.48"/>
+<path class="chart-spectrum" d="M382.94 194V193.45"/>
+<path class="chart-spectrum" d="M387.35 194V193.39"/>
+<path class="chart-spectrum" d="M391.76 194V193.25"/>
+<path class="chart-spectrum" d="M396.18 194V192.90"/>
+<path class="chart-spectrum" d="M400.59 194V192.41"/>
+<path class="chart-spectrum" d="M405.00 194V192.78"/>
+<path class="chart-peak-stem" d="M104.95 194V68.05"/>
+<circle class="chart-peak" cx="104.95" cy="68.05" r="3.6"/>
+<text class="chart-peak-label" x="104.95" y="58.05" text-anchor="middle">3 Hz</text>
+<path class="chart-peak-stem" d="M184.38 194V133.54"/>
+<circle class="chart-peak" cx="184.38" cy="133.54" r="3.6"/>
+<text class="chart-peak-label" x="184.38" y="123.54" text-anchor="middle">7.5 Hz</text>
+<path class="chart-peak-stem" d="M263.80 194V160.34"/>
+<circle class="chart-peak" cx="263.80" cy="160.34" r="3.6"/>
+<text class="chart-peak-label" x="263.80" y="150.34" text-anchor="middle">12 Hz</text>
+<text class="chart-axis-title" x="228.5" y="235" text-anchor="middle">Frequency (Hz)</text></svg>
+      <figcaption>One-sided amplitude spectrum after mean removal, scaled by 2/N for positive-frequency bins except Nyquist. The 0–20 Hz view shows the three injected frequencies. Record: 4 s; no taper or zero padding.</figcaption>
+    </figure>
+  </div>
+</section>
+      </article>
       <article class="research-row" id="rcs"><div class="research-meta"><span class="topic">Structural mechanics</span><span class="status">Structural research</span></div><div class="research-content"><h3>Seismic Performance of RCS Joints</h3><p>Research into the seismic behavior of reinforced-concrete-column and steel-beam connections, using nonlinear structural analysis.</p><details class="case-study"><summary>Research overview<span class="expand-icon" aria-hidden="true"></span></summary><div class="case-body"><dl><dt>Research question</dt><dd>How composite connections respond to seismic demands.</dd><dt>My contribution</dt><dd>Structural engineering research on RCS connections and their seismic response.</dd><dt>Approach</dt><dd>Nonlinear analysis to study the behavior of composite structural joints.</dd><dt>Evidence and scope</dt><dd>A research summary without unverified numerical results, publication claims or bibliographic details.</dd></dl></div></details></div></article>
       <article class="research-row slab-row" id="slab"><div class="research-meta"><span class="topic">Concrete structures</span><span class="status manuscript">Manuscript in preparation</span></div><div class="research-content"><h3>Slab Research</h3><p class="research-subtitle">Concrete slab behavior · Collaborative research</p><p>Research on concrete slab behavior, developed in collaboration. The research work is complete, and we are now writing the manuscript.</p><p class="research-status"><strong>Research completed; manuscript in preparation</strong></p><details class="case-study"><summary>Research status &amp; collaboration<span class="expand-icon" aria-hidden="true"></span></summary><div class="case-body"><dl><dt>Research focus</dt><dd>The behavior of concrete slabs.</dd><dt>Collaboration</dt><dd>A collaborative research project. I am contributing to manuscript preparation with a research collaborator.</dd><dt>Current stage</dt><dd>The research work has finished; manuscript writing is underway.</dd><dt>Scope of this overview</dt><dd>Coauthor names, detailed contributions, methods and findings are not presented here. These will be shared only with the collaborators' agreement.</dd></dl></div></details></div></article>
     </div></section>
@@ -144,6 +311,54 @@
       <div class="section-heading"><div><p class="eyebrow">Product Lab</p><h2 id="lab-title">Ideas beyond infrastructure.</h2></div><p>A smaller space for applying the same curiosity to movement, learning and sound.</p></div>
       <div class="lab-grid">
         <article class="lab-card" id="calis"><span class="lab-symbol" aria-hidden="true">/ /</span><p class="eyebrow">Computer vision</p><h3>Calis</h3><p>Collaborative product work exploring movement evaluation and exercise feedback.</p><details class="case-study"><summary>My focus<span class="expand-icon" aria-hidden="true"></span></summary><div class="case-body"><p>My contribution centers on movement evaluation and algorithm validation within a collaborative product team, connecting computer vision with practical exercise feedback.</p></div></details></article>
+        <article class="lab-card" id="tournament-predictor">
+          <svg class="lab-symbol league-symbol" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 7h20v8a10 10 0 0 1-20 0V7Zm0 3H8v4a7 7 0 0 0 7 7m19-11h6v4a7 7 0 0 1-7 7M24 25v10m-9 5h18M18 35h12"/></svg>
+          <p class="eyebrow">Full-stack development &amp; applied AI</p>
+          <h3>Tournament Predictor</h3>
+          <p>A social football prediction platform built during the 2026 World Cup. Friends can create private leagues, invite participants, predict match scores and follow automated standings.</p>
+          <details class="case-study"><summary>Product, architecture &amp; screenshots<span class="expand-icon" aria-hidden="true"></span></summary>
+            <div class="case-body">
+              <p>I built the platform around account-based leagues, automated scoring, live standings, and AI-assisted match recaps. External football results are synchronized to the game, while league members submit predictions before kickoff.</p>
+              <figure class="tournament-architecture" aria-labelledby="tournament-architecture-title">
+                <div class="tournament-figure-heading"><h4 id="tournament-architecture-title">Application architecture</h4><span class="figure-badge">High-level view</span></div>
+                <div class="tournament-flow" role="group" aria-label="Browser connects to the web application, which integrates account and game data, football results, and AI recaps.">
+                  <div class="tournament-node tournament-browser"><span class="tournament-role">Experience</span><strong>Players &amp; private leagues</strong><span>Browser · predictions · standings</span></div>
+                  <div class="tournament-connector" aria-hidden="true"></div>
+                  <div class="tournament-node tournament-core"><span class="tournament-role">Application</span><strong>Next.js</strong><span>Web interface &amp; server API</span></div>
+                  <div class="tournament-services">
+                    <div class="tournament-node tournament-service"><span class="tournament-role">Identity &amp; data</span><strong>Supabase</strong><span>Auth · Postgres · Realtime</span></div>
+                    <div class="tournament-node tournament-service"><span class="tournament-role">Match updates</span><strong>Football results API</strong><span>Scheduled result synchronization</span></div>
+                    <div class="tournament-node tournament-service"><span class="tournament-role">Engagement</span><strong>Groq AI</strong><span>LLM-generated match insights &amp; recaps</span></div>
+                  </div>
+                </div>
+                <figcaption>Overview based on the documented architecture. Match results and game rules drive scoring. The LLM supports insights and recaps.</figcaption>
+              </figure>
+              <section class="tournament-gallery" aria-labelledby="tournament-gallery-title">
+                <div class="tournament-figure-heading"><h4 id="tournament-gallery-title">Product in use</h4><span class="figure-badge">Anonymized screenshots</span></div>
+                <p class="tournament-gallery-intro">Four views from the mobile application. Select any screenshot to view it at full size.</p>
+                <div class="tournament-gallery-grid">
+                  <figure class="tournament-shot">
+                    <a class="tournament-shot-link" href="images/tournament-predictor/01-match-prediction.png" target="_blank" rel="noopener" aria-label="View full-size match prediction screenshot (opens in a new tab)"><img src="images/tournament-predictor/01-match-prediction.png" alt="Match prediction form with score inputs, match filters and predictions hidden until kickoff." width="691" height="912" loading="lazy" decoding="async"></a>
+                    <figcaption><span class="tournament-shot-index">01 / Predictions</span><strong>Match prediction</strong><span>Score entry, match filters and fair competition.</span></figcaption>
+                  </figure>
+                  <figure class="tournament-shot">
+                    <a class="tournament-shot-link" href="images/tournament-predictor/02-prematch-insights.png" target="_blank" rel="noopener" aria-label="View full-size pre-match insights screenshot (opens in a new tab)"><img src="images/tournament-predictor/02-prematch-insights.png" alt="Dark-mode match card with recent team results and AI-assisted pre-match insights." width="661" height="932" loading="lazy" decoding="async"></a>
+                    <figcaption><span class="tournament-shot-index">02 / Insights</span><strong>Pre-match analysis</strong><span>Recent results and AI-assisted commentary in dark mode.</span></figcaption>
+                  </figure>
+                  <figure class="tournament-shot">
+                    <a class="tournament-shot-link" href="images/tournament-predictor/03-standings.png" target="_blank" rel="noopener" aria-label="View full-size league standings screenshot (opens in a new tab)"><img src="images/tournament-predictor/03-standings.png" alt="Private league leaderboard with anonymized player labels, scores and a daily AI-assisted recap." width="691" height="1226" loading="lazy" decoding="async"></a>
+                    <figcaption><span class="tournament-shot-index">03 / Standings</span><strong>League leaderboard</strong><span>Rankings, scoring progress and an AI-assisted daily recap.</span></figcaption>
+                  </figure>
+                  <figure class="tournament-shot">
+                    <a class="tournament-shot-link" href="images/tournament-predictor/04-knockout-scoring.png" target="_blank" rel="noopener" aria-label="View full-size knockout scoring screenshot (opens in a new tab)"><img src="images/tournament-predictor/04-knockout-scoring.png" alt="Completed knockout match with final result, penalty shootout outcome and anonymized prediction scores." width="691" height="995" loading="lazy" decoding="async"></a>
+                    <figcaption><span class="tournament-shot-index">04 / Scoring</span><strong>Knockout-stage results</strong><span>Penalty shootout logic and prediction reveal with points.</span></figcaption>
+                  </figure>
+                </div>
+                <p class="tournament-privacy-note">Original application screenshots, cropped for clarity. Player names, league identifiers, invitation codes, avatars and personalized recap details have been anonymized or removed.</p>
+              </section>
+            </div>
+          </details>
+        </article>
         <article class="lab-card" id="pass-the-pen"><span class="lab-symbol pen-symbol" aria-hidden="true">Aa</span><p class="eyebrow">Language &amp; learning</p><h3>Pass the Pen</h3><p>An exploration of collaborative writing and interactive learning, informed by language teaching.</p><details class="case-study"><summary>My focus<span class="expand-icon" aria-hidden="true"></span></summary><div class="case-body"><p>Connecting teaching experience with independent product development for language learners, with a focus on learning through writing and interaction.</p></div></details></article>
         <article class="lab-card" id="vocal-lab"><span class="lab-symbol vocal-symbol" aria-hidden="true">∿</span><p class="eyebrow">Music &amp; signal processing</p><h3>Vocal Lab</h3><p>Exploring pitch analysis and interactive practice at the intersection of music and software.</p><details class="case-study"><summary>My focus<span class="expand-icon" aria-hidden="true"></span></summary><div class="case-body"><p>Audio frequency analysis, pitch-detection approaches and interactive singing exercises: product exploration connecting signal processing with musical practice.</p></div></details></article>
       </div>
