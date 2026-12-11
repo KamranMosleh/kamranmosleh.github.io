@@ -436,3 +436,39 @@ dd:last-child { margin-bottom: 0; }
   h2, h3, summary { break-after: avoid; }
   a { text-decoration: underline; }
 }
+
+/* Engineering Concepts & Insights */
+.insights-section { border-top:1px solid var(--line); border-bottom:1px solid var(--line); background:var(--paper); }
+.insights-inner { padding-block:4.5rem; }
+.insights-header { display:flex; align-items:flex-end; justify-content:space-between; gap:2rem; margin-bottom:2.3rem; }
+.insights-header h2 { max-width:34rem; margin-top:.6rem; }
+.insights-eyebrow { color:var(--blue); }
+.insights-lead { width:min(340px,100%); color:var(--muted); font-size:.95rem; line-height:1.65; }
+.insights-lead p { margin-top:.75rem; }
+.insights-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+.insights-grid:has(> .insight-card:only-child) { grid-template-columns:minmax(0,1fr); max-width:520px; margin-inline:auto; }
+.insight-card { display:flex; flex-direction:column; min-width:0; background:var(--paper); border:1px solid var(--line); border-radius:7px; overflow:hidden; }
+.insight-thumb { overflow:hidden; aspect-ratio:16/9; background:var(--wash); border-bottom:1px solid var(--line); }
+.insight-thumb img { display:block; width:100%; height:100%; object-fit:contain; }
+.insight-card-copy { display:flex; flex-direction:column; flex:1; gap:.55rem; padding:1.1rem 1.2rem 1.15rem; }
+.insight-topic { margin:0; text-transform:uppercase; font-size:.73rem; color:var(--blue); letter-spacing:.07em; font-weight:700; line-height:1.3; }
+.insight-card h3 { font-size:1.24rem; line-height:1.25; letter-spacing:-.025em; overflow-wrap:break-word; }
+.insight-card-copy>p:not(.insight-topic) { font-size:.88rem; line-height:1.5; color:var(--muted); margin:0 0 .55rem; }
+.insight-link { display:flex; align-items:center; gap:.3rem; flex-wrap:wrap; padding-top:.65rem; margin-top:auto; border-top:1px solid var(--line); font-weight:600; color:var(--blue); font-size:.86rem; text-decoration:none; }
+.insight-link:hover,.insight-link:focus-visible { text-decoration:underline; }
+.insight-disclosure { color:var(--muted); font-size:.85rem; line-height:1.5; margin-top:1.2rem; padding-left:.8rem; border-left:2px solid var(--line); }
+@media (max-width:900px) {
+  .insights-header { align-items:flex-start; gap:1.25rem; }
+  .insights-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .insights-break { display:none; }
+}
+@media (min-width:621px) {
+  .insights-grid:has(> .insight-card:nth-child(2):last-child) { grid-template-columns:repeat(2,minmax(0,1fr)); max-width:980px; margin-inline:auto; }
+}
+@media (max-width:620px) {
+  .insights-inner { padding-block:3rem; }
+  .insights-header { display:block; margin-bottom:1.5rem; }
+  .insights-lead { margin-top:.8rem; }
+  .insights-grid { grid-template-columns:1fr; gap:.85rem; }
+  .insight-card-copy { padding:1rem; }
+}

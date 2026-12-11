@@ -7,6 +7,10 @@ import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
+# Explicitly approved public post; do not allow external media, embeds, or repository links.
+APPROVED_EXTERNAL_LINKS = {
+    'https://www.linkedin.com/posts/kamran-mosleh_openbim-digitaltwin-graphdatabase-ugcPost-7508896093649244161-vvDx/',
+}
 VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'param', 'source', 'track', 'wbr'}
 
 
@@ -30,7 +34,7 @@ class Page(HTMLParser):
             self.ids.append(attrs['id'])
         for attr in ('href', 'src'):
             if attr in attrs:
-                self.links.append(attrs[attr])
+                self.links.append((tag, attr, attrs[attr]))
         if tag == 'img' and 'alt' not in attrs:
             self.errors.append('Image missing alt attribute')
         if tag == 'script':
@@ -80,7 +84,7 @@ def main():
         failures.extend(str(path.relative_to(ROOT)) + ': ' + err for err in errors)
     links = 0
     for path, page in pages.items():
-        for link in page.links:
+        for tag, attr, link in page.links:
             links += 1
             url = urlsplit(link)
             if url.scheme == 'mailto':
@@ -88,6 +92,8 @@ def main():
                     failures.append('Unapproved contact address')
                 continue
             if url.scheme or url.netloc:
+                if tag == 'a' and attr == 'href' and link in APPROVED_EXTERNAL_LINKS:
+                    continue
                 failures.append('External URL requires explicit disclosure review: ' + link)
                 continue
             if not link or link == '#':
@@ -106,8 +112,8 @@ def main():
     home = (ROOT / 'index.html').read_text(encoding='utf-8')
     if 'Research completed; manuscript in preparation' not in home:
         failures.append('Slab research status missing or altered; confirm milestone before changing')
-    if not (home.index('id="work"') < home.index('id="research"') < home.index('id="lab"')):
-        failures.append('Engineering/research must precede Product Lab')
+    if not (home.index('id="work"') < home.index('id="research"') < home.index('id="engineering-insights"') < home.index('id="lab"')):
+        failures.append('Engineering/research must precede Engineering Insights and Product Lab')
     for pattern in (r'github\.com', r'raw\.githubusercontent\.com', r'gh[pousr]_[A-Za-z0-9]{20,}', r'-----BEGIN .*PRIVATE KEY', r'Life Reset', r'Vision 2031'):
         for path in pages:
             if re.search(pattern, path.read_text(encoding='utf-8'), re.I):
