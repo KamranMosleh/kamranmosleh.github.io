@@ -7,9 +7,12 @@ import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-# Explicitly approved public post; do not allow external media, embeds, or repository links.
+# Explicitly approved public links; do not allow external media, embeds, or repository links.
+GITHUB_PROFILE = 'https://github.com/KamranMosleh'
 APPROVED_EXTERNAL_LINKS = {
     'https://www.linkedin.com/posts/kamran-mosleh_openbim-digitaltwin-graphdatabase-ugcPost-7508896093649244161-vvDx/',
+    GITHUB_PROFILE,
+    'https://library.sharif.ir/parvan/resource/401778/%D8%B9%D9%85%D9%84%DA%A9%D8%B1%D8%AF-%D9%84%D8%B1%D8%B2%D9%87-%D8%A7%DB%8C-%D9%82%D8%A7%D8%A8-%D9%87%D8%A7%DB%8C-%D9%85%D8%B1%DA%A9%D8%A8-%D9%85%D8%AA%D8%B4%DA%A9%D9%84-%D8%A7%D8%B2-%D8%B3%D8%AA%D9%88%D9%86-%D9%87%D8%A7%DB%8C-%D8%A8%D8%AA%D9%86-%D9%85%D8%B3%D9%84%D8%AD-%D9%88-%D8%AA%DB%8C%D8%B1-%D9%81%D9%88%D9%84%D8%A7%D8%AF%DB%8C/',
 }
 VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'param', 'source', 'track', 'wbr'}
 
@@ -116,7 +119,9 @@ def main():
         failures.append('Engineering/research must precede Engineering Insights and Product Lab')
     for pattern in (r'github\.com', r'raw\.githubusercontent\.com', r'gh[pousr]_[A-Za-z0-9]{20,}', r'-----BEGIN .*PRIVATE KEY', r'Life Reset', r'Vision 2031'):
         for path in pages:
-            if re.search(pattern, path.read_text(encoding='utf-8'), re.I):
+            # The profile page itself is approved; repository URLs (github.com/KamranMosleh/<repo>) still fail.
+            text = path.read_text(encoding='utf-8').replace('href="' + GITHUB_PROFILE + '"', '')
+            if re.search(pattern, text, re.I):
                 failures.append('Disclosure review required in ' + str(path.relative_to(ROOT)))
     if failures:
         print('\n'.join('FAIL: ' + failure for failure in failures))
