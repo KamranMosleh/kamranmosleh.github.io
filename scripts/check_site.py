@@ -43,7 +43,7 @@ class Page(HTMLParser):
         if tag == 'script':
             src = attrs.get('src', '')
             if not (
-                (src == 'js/project-map.js' and 'defer' in attrs)
+                (src == 'js/project-map.js?v=2' and 'defer' in attrs)
                 or (re.fullmatch(r'(?:\.\./)*js/theme\.js\?v=1', src)
                     and 'defer' not in attrs and 'async' not in attrs)
             ):
