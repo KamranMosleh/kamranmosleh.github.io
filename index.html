@@ -23,7 +23,7 @@
         <p class="eyebrow">Kamran Mosleh / Engineer</p>
         <h1 id="hero-title">Engineering &amp;<br><span>Digital Technology.</span></h1>
         <p class="hero-statement">Connecting structures,<br>data and real-world decisions.</p>
-        <p class="hero-description">I bring structural engineering and digital systems together through digital twins, structural health monitoring and applied research.</p>
+        <p class="hero-description">I build digital twins and structural monitoring tools. My research asks how engineers can use measurements to test what their models predict.</p>
         <div class="actions"><a class="button primary" href="#project-map">Explore my work</a><a class="button secondary" href="#cv">CV &amp; background</a></div>
       </div>
       <figure class="hero-figure">
@@ -126,8 +126,16 @@
       <div class="section-heading"><div><p class="eyebrow">Selected work</p><h2 id="work-title">Engineering, in practice.</h2></div><p>From physical infrastructure to the digital systems that help us understand it.</p></div>
       <article class="featured-project" id="lomtwin">
         <div class="project-identity"><p class="eyebrow">Professional work / Digital twins</p><h3>LomTWIN</h3><p class="project-subtitle">Bringing engineering context<br>into digital systems.</p><div class="tags"><span>openBIM / IFC</span><span>System architecture</span><span>Sensor integration</span></div><p class="project-credit">Company project · Collaborative engineering</p></div>
-        <div class="project-story"><p class="lead">Digital-twin development at the intersection of infrastructure, information models and sensor data.</p><p>My work connects engineering knowledge with the development of digital platforms. LomTWIN is a company and team effort; the project and its wider achievements belong to that collective context.</p>
-          <details class="case-study"><summary>Project context<span class="expand-icon" aria-hidden="true"></span></summary><div class="case-body"><dl><dt>Engineering context</dt><dd>Connecting information about physical assets with digital models and monitoring data.</dd><dt>My focus</dt><dd>Digital-twin development, engineering software architecture and the integration of model and sensor information within a team.</dd><dt>Approach</dt><dd>Use engineering semantics and interoperable information models to connect the physical and digital views of infrastructure.</dd><dt>Scope of this overview</dt><dd>Professional work described at a high level. Proprietary implementation, client information and internal results are not included.</dd></dl></div></details>
+        <div class="project-story">
+          <p class="lead">How can engineers find the sensor readings that belong to a particular part of a structure?</p>
+          <p>As part of the LomTWIN team, I help connect infrastructure models with monitoring data and design how engineers move between the two.</p>
+          <details class="case-study">
+            <summary>Project context<span class="expand-icon" aria-hidden="true"></span></summary>
+            <div class="case-body"><dl>
+              <dt>My role</dt><dd>I work on linking IFC and Revit models to sensor streams. I also map user journeys to understand how engineers inspect an asset and review its measurements.</dd>
+              <dt>Related engineering tools</dt><dd>In my wider BIM work, I built tools that convert spreadsheet requirements into Information Delivery Specification (IDS) files for automated model checks. I also developed Revit plugins for modelling tasks.</dd>
+            </dl></div>
+          </details>
         </div>
       </article>
       <div class="work-secondary">
@@ -138,7 +146,20 @@
 
     <section class="research-section" id="research" aria-labelledby="research-title"><div class="shell section">
       <div class="section-heading"><div><p class="eyebrow">Applied research</p><h2 id="research-title">Understanding how<br>structures behave.</h2></div><p>Structural mechanics, monitoring and computational methods — with a focus on engineering questions.</p></div>
-      <article class="research-row" id="shm"><div class="research-meta"><span class="topic">Monitoring &amp; systems</span><span class="status">MSc thesis research</span></div><div class="research-content"><h3>Event-Driven SHM Platform</h3><p>A thesis platform that brings event-driven software architecture to structural health monitoring and vibration-data analysis.</p><details class="case-study"><summary>Research overview<span class="expand-icon" aria-hidden="true"></span></summary><div class="case-body"><dl><dt>Research context</dt><dd>Organizing the flow from structural measurements to analysis in a monitoring system.</dd><dt>My contribution</dt><dd>Thesis work connecting structural health monitoring with software architecture and vibration-data processing.</dd><dt>Approach</dt><dd>An event-driven platform that separates the handling of data from its analysis.</dd><dt>Evidence and scope</dt><dd>This overview describes the thesis platform. It makes no claim of field deployment or independently validated performance.</dd></dl></div></details></div>
+      <article class="research-row" id="shm">
+        <div class="research-meta"><span class="topic">Monitoring &amp; systems</span><span class="status">MSc thesis research</span></div>
+        <div class="research-content">
+          <h3>Event-Driven SHM Platform</h3>
+          <p>I built a structural health monitoring platform and applied it to 12 channels of recorded acceleration from a heritage structure. Each result links back to the original measurements and processing settings.</p>
+          <details class="case-study">
+            <summary>Research overview<span class="expand-icon" aria-hidden="true"></span></summary>
+            <div class="case-body"><dl>
+              <dt>Reproducible processing</dt><dd>Separate services ingest, clean and analyse vibration data. Events trigger each stage, so the analysis method can change independently. Each run records the settings for detrending, filtering and resampling.</dd>
+              <dt>Tracking vibration modes</dt><dd>I used Frequency Domain Decomposition (FDD) to identify vibration modes and the Modal Assurance Criterion (MAC) to compare mode shapes across recordings.</dd>
+              <dt>Interpretation</dt><dd>Temperature can also shift a structure’s frequencies. The thesis workflow did not isolate environmental effects or quantify uncertainty in the modal estimates.</dd>
+            </dl></div>
+          </details>
+        </div>
       <section class="shm-visuals" aria-labelledby="shm-visuals-title">
   <div class="shm-visual-heading"><div><p class="eyebrow">Illustrated research workflow</p><h4 id="shm-visuals-title">From vibration signals to insight.</h4></div><p>Conceptual architecture and illustrative synthetic examples.</p></div>
   <figure class="shm-architecture shm-figure" aria-labelledby="shm-architecture-title">
@@ -303,8 +324,43 @@
   </div>
 </section>
       </article>
-      <article class="research-row" id="rcs"><div class="research-meta"><span class="topic">Structural mechanics</span><span class="status">Structural research</span></div><div class="research-content"><h3>Seismic Performance of RCS Joints</h3><p>Research into the seismic behavior of reinforced-concrete-column and steel-beam connections, using nonlinear structural analysis.</p><details class="case-study"><summary>Research overview<span class="expand-icon" aria-hidden="true"></span></summary><div class="case-body"><dl><dt>Research question</dt><dd>How composite connections respond to seismic demands.</dd><dt>My contribution</dt><dd>Structural engineering research on RCS connections and their seismic response.</dd><dt>Approach</dt><dd>Nonlinear analysis to study the behavior of composite structural joints.</dd><dt>Evidence and scope</dt><dd>A research summary without unverified numerical results, publication claims or bibliographic details.</dd></dl></div></details></div></article>
-      <article class="research-row slab-row" id="slab"><div class="research-meta"><span class="topic">Concrete structures</span><span class="status manuscript">Manuscript in preparation</span></div><div class="research-content"><h3>Slab Research</h3><p class="research-subtitle">Concrete slab behavior · Collaborative research</p><p>Research on concrete slab behavior, developed in collaboration. The research work is complete, and we are now writing the manuscript.</p><p class="research-status"><strong>Research completed; manuscript in preparation</strong></p><details class="case-study"><summary>Research status &amp; collaboration<span class="expand-icon" aria-hidden="true"></span></summary><div class="case-body"><dl><dt>Research focus</dt><dd>The behavior of concrete slabs.</dd><dt>Collaboration</dt><dd>A collaborative research project. I am contributing to manuscript preparation with a research collaborator.</dd><dt>Current stage</dt><dd>The research work has finished; manuscript writing is underway.</dd><dt>Scope of this overview</dt><dd>Coauthor names, detailed contributions, methods and findings are not presented here. These will be shared only with the collaborators' agreement.</dd></dl></div></details></div></article>
+      <article class="research-row" id="rcs">
+        <div class="research-meta"><span class="topic">Structural mechanics</span><span class="status">MSc thesis research</span></div>
+        <div class="research-content">
+          <h3>Seismic Performance of RCS Joints</h3>
+          <p>How does the behaviour of a joint between a reinforced concrete column and a steel beam affect the seismic response of a frame?</p>
+          <details class="case-study">
+            <summary>Research overview<span class="expand-icon" aria-hidden="true"></span></summary>
+            <div class="case-body"><dl>
+              <dt>Joint model</dt><dd>I modelled the nonlinear behaviour of these connections in OpenSees.</dd>
+              <dt>Frame analysis</dt><dd>I represented the joint behaviour with link elements in SAP2000 to study the response of the full frame under seismic loading.</dd>
+            </dl></div>
+          </details>
+        </div>
+      </article>
+      <article class="research-row slab-row" id="slab"><div class="research-meta"><span class="topic">Concrete structures</span><span class="status manuscript">Manuscript in preparation</span></div><div class="research-content"><h3>Slab Research</h3><p class="research-subtitle">Concrete slab behavior · Collaborative research</p><p>I contributed to laboratory testing and data analysis in a collaborative study of reinforced concrete slab behaviour.</p><p class="research-status"><strong>Research completed; manuscript in preparation</strong></p></div></article>
+      <article class="research-row" id="diseg">
+        <div class="research-meta"><span class="topic">Research scholarship</span><span class="status">2023–2024</span></div>
+        <div class="research-content">
+          <h3>DISEG Structural Monitoring Toolbox</h3>
+          <p>At Politecnico di Torino, I designed and built the Python/Tkinter interface for a toolbox supporting signal analysis and system identification with multichannel sensor data.</p>
+        </div>
+      </article>
+      <section class="research-row" aria-labelledby="interests-title">
+        <div class="research-meta"><span class="topic">Future directions</span></div>
+        <div class="research-content">
+          <h3 id="interests-title">Research &amp; Technology Interests</h3>
+          <p>When a bridge’s vibration pattern changes, how can we tell whether the cause is temperature, traffic or a change in the structure itself?</p>
+          <details class="case-study">
+            <summary>Questions I want to explore<span class="expand-icon" aria-hidden="true"></span></summary>
+            <div class="case-body"><dl>
+              <dt>Structural dynamics</dt><dd>How can we combine physical models with signal processing and system identification to separate environmental effects from changes in stiffness?</dd>
+              <dt>Digital twins</dt><dd>How can an open BIM model link inspection findings and sensor histories to the same component, even when the evidence conflicts?</dd>
+              <dt>Maintenance decisions</dt><dd>Could Bayesian updating show how much confidence to place in a condition estimate and help engineers decide what to inspect next?</dd>
+            </dl></div>
+          </details>
+        </div>
+      </section>
     </div></section>
 
     <section class="insights-section" id="engineering-insights" aria-labelledby="insights-title">
@@ -394,7 +450,8 @@
 
     <section class="about-section" id="about" aria-labelledby="about-title"><div class="shell about-grid section">
       <div><p class="eyebrow">About / Professional perspective</p><h2 id="about-title">An engineering foundation.<br>A systems perspective.</h2></div>
-      <div class="about-copy"><p class="lead">My work bridges structural engineering, digital transformation and the development of intelligent systems.</p><p>I am interested in how engineering knowledge and data can work together to make technology useful in practice — whether that means understanding a structure, connecting information or building a tool.</p><ul class="expertise-list"><li>Structural engineering &amp; nonlinear analysis</li><li>Digital twins &amp; openBIM</li><li>Structural health monitoring &amp; sensor data</li><li>Applied AI &amp; digital product development</li></ul><div id="cv" class="cv-panel"><h3>CV &amp; professional background</h3><p>For my current CV and a conversation about relevant experience, please get in touch.</p><a class="text-link" href="mailto:kamranmkh@gmail.com?subject=CV%20request">Request my CV</a></div></div>
+      <div class="about-copy"><p class="lead">My work bridges structural engineering, digital transformation and the development of intelligent systems.</p><p>I studied structural engineering at Sharif University of Technology and later explored how software and data can support infrastructure decisions at Politecnico di Torino.</p><ul class="expertise-list"><li>Structural engineering &amp; nonlinear analysis</li><li>Digital twins &amp; openBIM</li><li>Structural health monitoring &amp; sensor data</li><li>Applied AI &amp; digital product development</li></ul><div id="cv" class="cv-panel"><h3>CV &amp; professional background</h3><p>I hold an MSc in Structural Engineering (2014) and an MSc in Digital Skills for Sustainable Societal Transitions (2026).</p>
+        <p>2026 credentials include buildingSMART Professional Certification – Entry level and Bentley Accredited Developer: iTwin Platform – Associate.</p><a class="text-link" href="mailto:kamranmkh@gmail.com?subject=CV%20request">Request my CV</a></div></div>
     </div></section>
     <section class="section shell contact-section" id="contact" aria-labelledby="contact-title"><div><p class="eyebrow">Contact</p><h2 id="contact-title">Let’s connect<br>engineering and ideas.</h2><p>For engineering, R&amp;D and research conversations.</p></div><a class="contact-email" href="mailto:kamranmkh@gmail.com">kamranmkh@gmail.com</a></section>
   </main>
