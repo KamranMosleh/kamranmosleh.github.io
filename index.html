@@ -17,7 +17,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <title>Kamran Mosleh — Engineering &amp; Digital Technology</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <script src="js/theme.js?v=1"></script><link rel="stylesheet" href="css/style.css?v=project-map-return-1">
+  <script src="js/theme.js?v=1"></script><link rel="stylesheet" href="css/style.css?v=rcs-schematic-1">
   <script src="js/project-map.js?v=2" defer></script>
 </head>
 <body>
@@ -339,6 +339,61 @@
         <div class="research-content">
           <h3>Seismic Performance of RCS Joints</h3>
           <p>How does the behaviour of a joint between a reinforced concrete column and a steel beam affect the seismic response of a frame?</p>
+          <figure class="shm-figure rcs-figure" aria-labelledby="rcs-figure-title">
+            <div class="shm-figure-header"><h4 id="rcs-figure-title">From joint model to frame model</h4><span class="figure-badge">Conceptual schematic</span></div>
+            <div class="rcs-panels">
+              <div class="rcs-panel">
+                <p class="rcs-step"><span>01</span>Joint model · OpenSees</p>
+                <svg class="rcs-svg" viewBox="-10 0 340 250" role="img" aria-labelledby="rcs-joint-title rcs-joint-desc">
+                  <title id="rcs-joint-title">RCS joint</title>
+                  <desc id="rcs-joint-desc">A reinforced concrete column with a steel beam framing through it. The region where they meet, the joint panel, is highlighted.</desc>
+                  <rect class="rcs-concrete" x="130" y="12" width="60" height="226"/>
+                  <path class="rcs-rebar" d="M140 16V234M180 16V234"/>
+                  <path class="rcs-tie" d="M134 30H186M134 52H186M134 74H186M134 96H186M134 158H186M134 180H186M134 202H186M134 224H186"/>
+                  <rect class="rcs-web" x="12" y="111" width="296" height="28"/>
+                  <path class="rcs-flange" d="M12 109H308M12 141H308"/>
+                  <rect class="rcs-panel-zone" x="126" y="104" width="68" height="42"/>
+                  <path class="rcs-load" d="M34 82a26 26 0 0 0 0 68M286 82a26 26 0 0 1 0 68"/>
+                  <path class="rcs-load-head" d="M28 145l6 5 6-5M280 145l6 5 6-5"/>
+                  <path class="rcs-leader" d="M194 146L222 186"/>
+                  <text x="198" y="30">RC column</text>
+                  <text x="50" y="98">Steel beam</text>
+                  <text class="rcs-accent-text" x="208" y="200">Joint panel</text>
+                  <text class="rcs-small" x="12" y="176">Cyclic seismic</text>
+                  <text class="rcs-small" x="12" y="191">demand</text>
+                </svg>
+              </div>
+              <div class="rcs-panel">
+                <p class="rcs-step"><span>02</span>Frame model · SAP2000</p>
+                <svg class="rcs-svg" viewBox="0 0 340 250" role="img" aria-labelledby="rcs-frame-title rcs-frame-desc">
+                  <title id="rcs-frame-title">Frame model with link elements</title>
+                  <desc id="rcs-frame-desc">A two-bay, three-storey frame of concrete columns and steel beams. Every beam-to-column joint is a link element that carries the nonlinear joint behaviour.</desc>
+                  <path class="rcs-ground" d="M8 228H228"/>
+                  <path class="rcs-hatch" d="M20 228l-8 10M40 228l-8 10M110 228l-8 10M130 228l-8 10M200 228l-8 10M220 228l-8 10"/>
+                  <rect class="rcs-concrete" x="24" y="44" width="8" height="184"/>
+                  <rect class="rcs-concrete" x="114" y="44" width="8" height="184"/>
+                  <rect class="rcs-concrete" x="204" y="44" width="8" height="184"/>
+                  <path class="rcs-beam" d="M32 168H114 M122 168H204 M32 106H114 M122 106H204 M32 48H114 M122 48H204"/>
+                  <g class="rcs-link">
+                    <circle cx="28" cy="168" r="6"/><circle cx="118" cy="168" r="6"/><circle cx="208" cy="168" r="6"/>
+                    <circle cx="28" cy="106" r="6"/><circle cx="118" cy="106" r="6"/><circle cx="208" cy="106" r="6"/>
+                    <circle cx="28" cy="48" r="6"/><circle cx="118" cy="48" r="6"/><circle cx="208" cy="48" r="6"/>
+                  </g>
+                  <circle class="rcs-callout" cx="118" cy="106" r="17"/>
+                  <path class="rcs-leader" d="M133 98L228 78"/>
+                  <text class="rcs-accent-text" x="232" y="76">Link element</text>
+                  <text class="rcs-small" x="232" y="92">joint behaviour</text>
+                  <text class="rcs-small" x="232" y="106">from step 01</text>
+                </svg>
+              </div>
+            </div>
+            <ul class="rcs-legend" aria-label="Legend">
+              <li><span class="rcs-key rcs-key-concrete"></span>Reinforced concrete column</li>
+              <li><span class="rcs-key rcs-key-steel"></span>Steel beam</li>
+              <li><span class="rcs-key rcs-key-link"></span>Nonlinear joint as link element</li>
+            </ul>
+            <figcaption>A generic RCS connection and how its nonlinear behaviour enters a frame model as link elements. Not to scale. It does not show the thesis detailing, loading or results.</figcaption>
+          </figure>
           <details class="case-study">
             <summary>Research overview<span class="expand-icon" aria-hidden="true"></span></summary>
             <div class="case-body"><dl>

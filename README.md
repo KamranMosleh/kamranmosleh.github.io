@@ -21,7 +21,7 @@ No package installation, external fonts or analytics are required. Native HTML d
 - `css/style.css`: shared responsive styles, focus states, reduced-motion and print support.
 - `js/project-map.js`: synchronizes the mobile branch selector with horizontal scrolling.
 - `js/theme.js`: applies the saved theme before render and controls the site-wide theme switch.
-- `research/digitalization_in_engineering/index.html`: retained existing engineering note with repaired navigation and asset paths.
+- `research/digitalization_in_engineering/index.html`: compatibility page for the retired general note; it points visitors to Applied Research and Research interests.
 - `projects/project1.html`: compatibility page replacing the former sample project.
 - `scripts/check_site.py`: local link, markup and content-boundary checks. Run `python scripts/check_site.py`.
 - `scripts/check_theme.js`: theme preference regression checks. Run `node scripts/check_theme.js`.
