@@ -16,7 +16,7 @@ No package installation, external fonts or analytics are required. Native HTML d
 
 - `images/portfolio-logo.svg`: scalable feedback-and-evolution logo.
 - `favicon.svg`: compact two-bar variant for browser tabs.
-- `index.html`: Work, Applied Research, Product Lab, About, CV request and Contact.
+- `index.html`: Work, Applied Research (including future research questions), Engineering Concepts & Insights, Product Lab, About, CV request and Contact.
 - `css/style.css`: shared responsive styles, focus states, reduced-motion and print support.
 - `js/project-map.js`: synchronizes the mobile branch selector with horizontal scrolling.
 - `js/theme.js`: applies the saved theme before render and controls the site-wide theme switch.
