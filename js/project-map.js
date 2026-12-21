@@ -2,6 +2,19 @@
   const map = document.querySelector('#project-map');
   if (!map) return;
 
+  const returnLink = document.querySelector('.map-return');
+  if (returnLink) {
+    const updateReturnLink = () => {
+      // Topic links leave the page's scroll padding above their target.
+      const topPadding = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+      returnLink.hidden = Math.floor(map.getBoundingClientRect().bottom) > topPadding;
+    };
+    window.addEventListener('scroll', updateReturnLink, { passive: true });
+    window.addEventListener('resize', updateReturnLink);
+    window.addEventListener('pageshow', updateReturnLink);
+    updateReturnLink();
+  }
+
   const scroller = map.querySelector('.map-scroll');
   const branches = [...map.querySelectorAll('.map-branch')];
   const controls = map.querySelector('.map-controls');
