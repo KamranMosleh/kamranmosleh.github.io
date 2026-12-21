@@ -1,5 +1,5 @@
 <p>
-  <a href="https://kamranmosleh.github.io/" aria-label="Visit the portfolio"><img src="images/portfolio-logo.png" alt="Kamran Mosleh portfolio logo (KM)" width="48" height="48"></a>
+  <a href="https://kamranmosleh.github.io/" aria-label="Visit the portfolio"><img src="images/portfolio-logo.svg" alt="Kamran Mosleh portfolio logo — feedback and adaptive evolution" width="72" height="41"></a>
 </p>
 
 # Kamran Mosleh — portfolio
@@ -14,6 +14,8 @@ No package installation, external fonts or analytics are required. Native HTML d
 
 ## Structure
 
+- `images/portfolio-logo.svg`: scalable feedback-and-evolution logo.
+- `favicon.svg`: compact two-bar variant for browser tabs.
 - `index.html`: Work, Applied Research, Product Lab, About, CV request and Contact.
 - `css/style.css`: shared responsive styles, focus states, reduced-motion and print support.
 - `js/project-map.js`: synchronizes the mobile branch selector with horizontal scrolling.
