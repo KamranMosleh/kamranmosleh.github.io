@@ -30,7 +30,7 @@ The original image files are retained but are not used in the redesigned pages. 
 
 ## Content rules
 
-Keep underlying project repositories private. Never add their source code or repository URLs to portfolio pages, assets or downloads. The only approved external links are listed in `APPROVED_EXTERNAL_LINKS` in `scripts/check_site.py`: the published LinkedIn video post, the GitHub profile page (not individual repositories) and the Sharif University library record of the RCS thesis. Only use approved, sanitized project descriptions and media. Respect employer/client IP, separate personal contributions from team achievements, and obtain consent before adding collaborators' names, affiliations or logos. Keep clearance evidence outside this public repository.
+Keep underlying project repositories private. Never add their source code or repository URLs to portfolio pages, assets or downloads. The only approved external links are listed in `APPROVED_EXTERNAL_LINKS` in `scripts/check_site.py`: the published LinkedIn video post, the LinkedIn profile page, the GitHub profile page (not individual repositories) and the Sharif University library record of the RCS thesis. Only use approved, sanitized project descriptions and media. Respect employer/client IP, separate personal contributions from team achievements, and obtain consent before adding collaborators' names, affiliations or logos. Keep clearance evidence outside this public repository.
 
 Slab Research must retain the status **Research completed; manuscript in preparation** until a new milestone is confirmed. It is collaborative concrete-slab research, not a publication entry. Do not invent results, methods, authorship order, a venue or DOI. Coauthor names and research material require consent.
 
